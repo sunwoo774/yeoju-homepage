@@ -1,5 +1,6 @@
-/* Colors only: layout, typography, shapes and interactions use the Gapyeong UI. */
-:root{--region-primary:#234d3e;--region-secondary:#176b67;--region-accent:#8b7041;--region-surface:#fff;--region-background:#fbfaf6;--region-soft:#f3f4ee;--region-border:#dce2d8;--region-text:#293c32;--region-muted:#626e66;--region-contact:#e4eee7}
+/* Colors only: layout, typography, shapes and interactions use the Gapyeong UI.
+   Yeoju palette: burgundy + rice-gold, warm ivory (restored from pre-hub design, style.css.before-yeoju-refresh.bak). */
+:root{--region-primary:#7C2F3E;--region-secondary:#9C7C1A;--region-accent:#C9A227;--region-surface:#FFFCF6;--region-background:#FBF3E4;--region-soft:#F3E9C7;--region-border:#E8DCC6;--region-text:#241417;--region-muted:#5A4247;--region-contact:#F3E9C7}
 body{color:var(--region-text);background:var(--region-surface)}
 .hub-section{background:var(--region-surface)}
 .hub-section.soft,#cta{background:var(--region-soft);border-color:var(--region-border)}
